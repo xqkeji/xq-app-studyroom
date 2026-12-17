@@ -11,28 +11,24 @@ return [
 			'text',
 			'name'=>'username',
 			'var_icon'=>'bi bi-person-circle',
-			'attr_placeholder'=>'请输入学号',
+			'attr_placeholder'=>'è¯·è¾å¥å­¦å·',
 		],
 		[
 			'password',
 			'name'=>'password',
 			'var_icon'=>'bi bi-key-fill',
-			'attr_placeholder'=>'请输入登录密码',
+			'attr_placeholder'=>'è¯·è¾å¥ç»å½å¯ç ',
 		],
 		[
-			'text',
-			'template'=>'admin_captcha',
-			'name'=>'captcha',
+			'@Captcha',
 			'attr_placeholder'=>'验证码',
-			'attr_style'=>'float:left;',
-			'var_url'=>xq_url('student/captcha'),
 		],
 		'csrf',
 		[
 			'submit',
 			'template'=>'admin_login_btn',
 			'name'=>'submit',
-			'attr_value'=>'登录',
+			'attr_value'=>'ç»å½',
 			'attr_class'=>'btn btn-success'
 		]
 	],

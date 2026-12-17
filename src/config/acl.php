@@ -20,6 +20,6 @@ return [
 		],
 	],
 	'guest'=>[
-		'student'=>['login','captcha'],
+		'student'=>['login','captchadata','captchacheck'],
 	],
 ];
