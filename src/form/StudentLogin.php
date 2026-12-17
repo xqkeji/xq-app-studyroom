@@ -11,13 +11,13 @@ return [
 			'text',
 			'name'=>'username',
 			'var_icon'=>'bi bi-person-circle',
-			'attr_placeholder'=>'è¯·è¾å¥å­¦å·',
+			'attr_placeholder'=>'请输入学号',
 		],
 		[
 			'password',
 			'name'=>'password',
 			'var_icon'=>'bi bi-key-fill',
-			'attr_placeholder'=>'è¯·è¾å¥ç»å½å¯ç ',
+			'attr_placeholder'=>'请输入登录密码',
 		],
 		[
 			'@Captcha',
@@ -28,7 +28,7 @@ return [
 			'submit',
 			'template'=>'admin_login_btn',
 			'name'=>'submit',
-			'attr_value'=>'ç»å½',
+			'attr_value'=>'登录',
 			'attr_class'=>'btn btn-success'
 		]
 	],
